@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | vt_prof1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="profile-header">
+    <div class="banner"></div>
+    <div class="profile-info">
+      <div class="avatar-wrap">
+        <span class="avatar-fallback">🎮</span>
+        <img class="avatar-img" src="avatar.png" alt="Avatar" />
+      </div>
+      <div class="profile-text">
+        <h1 id="p-name">—</h1>
+        <p class="tagline" id="p-roblox">—</p>
+      </div>
+    </div>
+
+    <ul class="badges">
+      <li id="p-country">—</li>
+      <li id="p-zodiac">—</li>
+      <li id="p-birthday">—</li>
+    </ul>
+    
+    <!-- A frase foi movida para cá -->
+    <p class="tester-title">Brazilian QA Tester for Roblox games · 17y</p>
+  </header>
+
+  <main>
+    <section class="counter-card">
+      <span class="counter-num" id="total-games">0</span>
+      <div class="counter-text">
+        <span class="counter-label">Jogos</span>
+        <span class="counter-sub">testados</span>
+      </div>
+    </section>
+
+    <section class="games-section">
+      <h2 class="section-title">Catálogo de Jogos</h2>
+      <div id="games-list" class="games-list"></div>
+    </section>
+  </main>
+
+  <!-- Footer original removido -->
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

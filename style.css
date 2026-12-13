@@ -1,0 +1,298 @@
+:root {
+  --bg:          #ffffff;
+  --surface:     #f8f8f8;
+  --surface-hover: #f0f0f0;
+  --border:      #e5e5e5;
+  --border-hover: #111111;
+  --text:        #0a0a0a;
+  --muted:       #6b6b6b;
+  --radius:      12px;
+  --font: "Inter", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:       #09090b;
+    --surface:  #141417;
+    --surface-hover: #1c1c21;
+    --border:   #27272a;
+    --border-hover: #ffffff;
+    --text:     #f5f5f5;
+    --muted:    #a1a1aa;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+/* ---------- HEADER / PERFIL ---------- */
+.profile-header {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 0;
+  width: 100%;
+}
+
+.banner {
+  height: 1px;
+  background: var(--border);
+  margin-bottom: 2rem;
+}
+
+.profile-info {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.25rem;
+}
+
+.avatar-wrap {
+  width: 90px; height: 90px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  margin-bottom: -15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.avatar-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(1);
+}
+.avatar-fallback {
+  position: absolute;
+  font-size: 2rem;
+  z-index: 0;
+  color: var(--muted);
+}
+
+.profile-text h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+.tagline {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 0.2rem;
+  font-family: monospace;
+}
+
+.roblox-link {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-underline-offset: 4px;
+  transition: all 0.2s ease;
+}
+.roblox-link:hover {
+  color: var(--muted);
+  text-decoration-color: var(--text);
+}
+
+/* ---------- BADGES & TEXTO DO TOPO ---------- */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin-top: 2rem;
+}
+.badges li {
+  font-size: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* Frase trazida para cima */
+.tester-title {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- MAIN ---------- */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  width: 100%;
+  flex: 1;
+}
+
+/* ---------- CONTADOR ---------- */
+.counter-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 3rem;
+}
+.counter-num {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+.counter-text { display: flex; flex-direction: column; }
+.counter-label { font-size: 0.9rem; font-weight: 700; text-transform: uppercase; }
+.counter-sub { font-size: 0.8rem; color: var(--muted); }
+
+/* ---------- GRID DE JOGOS ---------- */
+.section-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.games-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+  gap: 1rem;
+  list-style: none;
+}
+
+/* ---------- CARDS QUADRADOS ---------- */
+.game-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text);
+  transition: all 0.2s ease;
+  aspect-ratio: 1 / 1; 
+  overflow: hidden;
+}
+
+.game-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.card-number {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Imagem do jogo que vem da API */
+.card-image {
+  width: 100%;
+  flex-grow: 1; /* Ocupa todo o espaço vazio no meio */
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--border); /* Cor de fundo enquanto carrega */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+/* ---------- ESTRELAS ---------- */
+.stars-container {
+  position: relative;
+  display: inline-block;
+  font-size: 1rem;
+  color: #3f3f46;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+.stars-filled {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  color: var(--text);
+  white-space: nowrap;
+}
+.rating-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* ---------- RESPONSIVO (CELULAR) ---------- */
+@media (max-width: 600px) {
+  .profile-header { padding-top: 1.5rem; }
+  .avatar-wrap { width: 80px; height: 80px; margin-bottom: -10px; }
+  .profile-text h1 { font-size: 1.5rem; }
+  
+  .games-list { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 0.75rem;
+  }
+  
+  .game-card { 
+    padding: 0.75rem; 
+  }
+  
+  .card-title { 
+    font-size: 0.85rem; 
+  }
+
+  .card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    margin-top: 0.5rem;
+  }
+  
+  .stars-container { font-size: 0.75rem; }
+  .rating-text { font-size: 0.7rem; }
+}
