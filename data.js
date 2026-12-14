@@ -77,8 +77,13 @@ const games = [
     rating: 4.0
   },
   {
-    name: "Anime Swarm | #4",
+    name: "Anime Swarm",
     link: "https://www.roblox.com/pt/games/102608388114113/Anime-Swarm",
     rating: 5.0
+  }
+  {
+    name: "Steal an eboy!",
+    link: "https://www.roblox.com/pt/games/117406221804117/Steal-an-eboy",
+    rating: 3.5
   }
 ];
