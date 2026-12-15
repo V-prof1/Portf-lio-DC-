@@ -80,10 +80,25 @@ const games = [
     name: "Anime Swarm",
     link: "https://www.roblox.com/pt/games/102608388114113/Anime-Swarm",
     rating: 5.0
-  }
+  },
   {
     name: "Steal an eboy!",
     link: "https://www.roblox.com/pt/games/117406221804117/Steal-an-eboy",
     rating: 3.5
+  },
+  {
+    name: "Dread Dens",
+    link: "https://www.roblox.com/pt/games/82088377533182/Dread-Dens",
+    rating: 3.5
+  },
+  {
+    name: "Survive Exam Week",
+    link: "https://www.roblox.com/pt/games/94249479553001/Survive-Exam-Week",
+    rating: 5.0
+  },
+  {
+    name: "+1 PVP Evolution!",
+    link: "https://www.roblox.com/pt/games/109074453036349/1-PVP-Evolution",
+    rating: 5.0
   }
 ];
