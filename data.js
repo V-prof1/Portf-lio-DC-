@@ -105,5 +105,10 @@ const games = [
     name: "Boss Tower Incremental",
     link: "https://www.roblox.com/pt/games/121534035816422/Boss-Tower-Incremental",
     rating: 5.0
+  },
+  {
+    name: "Aura Pets",
+    link: "https://www.roblox.com/pt/games/71468936157028/Aura-pets",
+    rating: 3.5
   }
 ];
