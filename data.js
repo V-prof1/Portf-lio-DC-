@@ -110,5 +110,10 @@ const games = [
     name: "Aura Pets",
     link: "https://www.roblox.com/pt/games/71468936157028/Aura-pets",
     rating: 3.5
+  },
+  {
+    name: "Bond With Magical Creatures",
+    link: "https://www.roblox.com/pt/games/107232982978141/Bond-with-Magical-Creatures",
+    rating: 3.0
   }
 ];
