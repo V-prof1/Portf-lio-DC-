@@ -100,5 +100,10 @@ const games = [
     name: "+1 PVP Evolution!",
     link: "https://www.roblox.com/pt/games/109074453036349/1-PVP-Evolution",
     rating: 5.0
+  },
+  {
+    name: "Boss Tower Incremental",
+    link: "https://www.roblox.com/pt/games/121534035816422/Boss-Tower-Incremental",
+    rating: 5.0
   }
 ];
